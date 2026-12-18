@@ -8,11 +8,11 @@
       "file_path": "pdfs/ZQvfHyfgBtA.txt"
     },
     {
-      "id": "2aPNX7gkKXU",
+      "id": "YGG9VLzeMk8",
       "title": "Tutorial Video (car diagnostic code OBD2 basics)",
-      "url": "https://www.youtube.com/watch?v=2aPNX7gkKXU",
+      "url": "https://www.youtube.com/watch?v=YGG9VLzeMk8",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/2aPNX7gkKXU.txt"
+      "file_path": "pdfs/YGG9VLzeMk8.txt"
     }
   ],
   "electronics": [
@@ -24,11 +24,11 @@
       "file_path": "pdfs/r3MFuAdkHEM.txt"
     },
     {
-      "id": "tiGw9PQbvrg",
+      "id": "GLaBjiL4Vg4",
       "title": "Tutorial Video (arduino projects tutorial)",
-      "url": "https://www.youtube.com/watch?v=tiGw9PQbvrg",
+      "url": "https://www.youtube.com/watch?v=GLaBjiL4Vg4",
       "amharic_text": "ይህ በelectronics ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/tiGw9PQbvrg.txt"
+      "file_path": "pdfs/GLaBjiL4Vg4.txt"
     }
   ],
   "coding": [
@@ -56,11 +56,11 @@
       "file_path": "pdfs/c4VrA0kx5zc.txt"
     },
     {
-      "id": "EAyzRmAKueE",
+      "id": "yGiV6CpkgIo",
       "title": "Tutorial Video (robotics basics tutorial)",
-      "url": "https://www.youtube.com/watch?v=EAyzRmAKueE",
+      "url": "https://www.youtube.com/watch?v=yGiV6CpkgIo",
       "amharic_text": "ይህ በautomation ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/EAyzRmAKueE.txt"
+      "file_path": "pdfs/yGiV6CpkgIo.txt"
     }
   ]
 }
