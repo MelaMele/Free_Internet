@@ -1,43 +1,43 @@
 {
   "automotive": [
     {
-      "id": "zYMzE4xnjtc",
+      "id": "ZQvfHyfgBtA",
       "title": "Tutorial Video (car engine working tutorial)",
-      "url": "https://www.youtube.com/watch?v=zYMzE4xnjtc",
+      "url": "https://www.youtube.com/watch?v=ZQvfHyfgBtA",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/zYMzE4xnjtc.txt"
+      "file_path": "pdfs/ZQvfHyfgBtA.txt"
     },
     {
-      "id": "5BPEaSFNtg4",
+      "id": "L8PBpDCcSg8",
       "title": "Tutorial Video (car diagnostic code OBD2 basics)",
-      "url": "https://www.youtube.com/watch?v=5BPEaSFNtg4",
+      "url": "https://www.youtube.com/watch?v=L8PBpDCcSg8",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/5BPEaSFNtg4.txt"
+      "file_path": "pdfs/L8PBpDCcSg8.txt"
     }
   ],
   "electronics": [
     {
-      "id": "r3MFuAdkHEM",
+      "id": "SGvOmwZvhVk",
       "title": "Tutorial Video (electronics tutorial for beginners)",
-      "url": "https://www.youtube.com/watch?v=r3MFuAdkHEM",
+      "url": "https://www.youtube.com/watch?v=SGvOmwZvhVk",
       "amharic_text": "ይህ በelectronics ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/r3MFuAdkHEM.txt"
+      "file_path": "pdfs/SGvOmwZvhVk.txt"
     },
     {
-      "id": "tiGw9PQbvrg",
+      "id": "C817esrtUQ4",
       "title": "Tutorial Video (arduino projects tutorial)",
-      "url": "https://www.youtube.com/watch?v=tiGw9PQbvrg",
+      "url": "https://www.youtube.com/watch?v=C817esrtUQ4",
       "amharic_text": "ይህ በelectronics ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/tiGw9PQbvrg.txt"
+      "file_path": "pdfs/C817esrtUQ4.txt"
     }
   ],
   "coding": [
     {
-      "id": "fWjsdhR3z3c",
+      "id": "kqtD5dpn9C8",
       "title": "Tutorial Video (python programming tutorial beginners)",
-      "url": "https://www.youtube.com/watch?v=fWjsdhR3z3c",
+      "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
       "amharic_text": "ይህ በcoding ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/fWjsdhR3z3c.txt"
+      "file_path": "pdfs/kqtD5dpn9C8.txt"
     },
     {
       "id": "iWS9ogMPOI0",
