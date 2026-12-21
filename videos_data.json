@@ -1,18 +1,18 @@
 {
   "automotive": [
     {
-      "id": "ZQvfHyfgBtA",
+      "id": "zA_19bHxEYg",
       "title": "Tutorial Video (car engine working tutorial)",
-      "url": "https://www.youtube.com/watch?v=ZQvfHyfgBtA",
+      "url": "https://www.youtube.com/watch?v=zA_19bHxEYg",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/ZQvfHyfgBtA.txt"
+      "file_path": "pdfs/zA_19bHxEYg.txt"
     },
     {
-      "id": "L8PBpDCcSg8",
+      "id": "lpenIb9Yfn4",
       "title": "Tutorial Video (car diagnostic code OBD2 basics)",
-      "url": "https://www.youtube.com/watch?v=L8PBpDCcSg8",
+      "url": "https://www.youtube.com/watch?v=lpenIb9Yfn4",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/L8PBpDCcSg8.txt"
+      "file_path": "pdfs/lpenIb9Yfn4.txt"
     }
   ],
   "electronics": [
@@ -24,11 +24,11 @@
       "file_path": "pdfs/SGvOmwZvhVk.txt"
     },
     {
-      "id": "C817esrtUQ4",
+      "id": "l2yrDmrPW70",
       "title": "Tutorial Video (arduino projects tutorial)",
-      "url": "https://www.youtube.com/watch?v=C817esrtUQ4",
+      "url": "https://www.youtube.com/watch?v=l2yrDmrPW70",
       "amharic_text": "ይህ በelectronics ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/C817esrtUQ4.txt"
+      "file_path": "pdfs/l2yrDmrPW70.txt"
     }
   ],
   "coding": [
