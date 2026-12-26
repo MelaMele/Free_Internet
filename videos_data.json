@@ -8,36 +8,36 @@
       "file_path": "pdfs/ZQvfHyfgBtA.txt"
     },
     {
-      "id": "lpenIb9Yfn4",
+      "id": "TN9ZyIW_ZJg",
       "title": "Tutorial Video (car diagnostic code OBD2 basics)",
-      "url": "https://www.youtube.com/watch?v=lpenIb9Yfn4",
+      "url": "https://www.youtube.com/watch?v=TN9ZyIW_ZJg",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/lpenIb9Yfn4.txt"
+      "file_path": "pdfs/TN9ZyIW_ZJg.txt"
     }
   ],
   "electronics": [
     {
-      "id": "r3MFuAdkHEM",
+      "id": "SGvOmwZvhVk",
       "title": "Tutorial Video (electronics tutorial for beginners)",
-      "url": "https://www.youtube.com/watch?v=r3MFuAdkHEM",
+      "url": "https://www.youtube.com/watch?v=SGvOmwZvhVk",
       "amharic_text": "ይህ በelectronics ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/r3MFuAdkHEM.txt"
+      "file_path": "pdfs/SGvOmwZvhVk.txt"
     },
     {
-      "id": "JvmIutmQd9U",
+      "id": "yi29dbPnu28",
       "title": "Tutorial Video (arduino projects tutorial)",
-      "url": "https://www.youtube.com/watch?v=JvmIutmQd9U",
+      "url": "https://www.youtube.com/watch?v=yi29dbPnu28",
       "amharic_text": "ይህ በelectronics ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/JvmIutmQd9U.txt"
+      "file_path": "pdfs/yi29dbPnu28.txt"
     }
   ],
   "coding": [
     {
-      "id": "QXeEoD0pB3E",
+      "id": "fWjsdhR3z3c",
       "title": "Tutorial Video (python programming tutorial beginners)",
-      "url": "https://www.youtube.com/watch?v=QXeEoD0pB3E",
+      "url": "https://www.youtube.com/watch?v=fWjsdhR3z3c",
       "amharic_text": "ይህ በcoding ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/QXeEoD0pB3E.txt"
+      "file_path": "pdfs/fWjsdhR3z3c.txt"
     },
     {
       "id": "iWS9ogMPOI0",
@@ -56,11 +56,11 @@
       "file_path": "pdfs/c4VrA0kx5zc.txt"
     },
     {
-      "id": "TFkUan5Uujs",
+      "id": "EAyzRmAKueE",
       "title": "Tutorial Video (robotics basics tutorial)",
-      "url": "https://www.youtube.com/watch?v=TFkUan5Uujs",
+      "url": "https://www.youtube.com/watch?v=EAyzRmAKueE",
       "amharic_text": "ይህ በautomation ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/TFkUan5Uujs.txt"
+      "file_path": "pdfs/EAyzRmAKueE.txt"
     }
   ]
 }
