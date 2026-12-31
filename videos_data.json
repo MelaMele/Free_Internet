@@ -1,18 +1,18 @@
 {
   "automotive": [
     {
-      "id": "ZQvfHyfgBtA",
+      "id": "zYMzE4xnjtc",
       "title": "Tutorial Video (car engine working tutorial)",
-      "url": "https://www.youtube.com/watch?v=ZQvfHyfgBtA",
+      "url": "https://www.youtube.com/watch?v=zYMzE4xnjtc",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/ZQvfHyfgBtA.txt"
+      "file_path": "pdfs/zYMzE4xnjtc.txt"
     },
     {
-      "id": "5BPEaSFNtg4",
+      "id": "02VzpIKabL8",
       "title": "Tutorial Video (car diagnostic code OBD2 basics)",
-      "url": "https://www.youtube.com/watch?v=5BPEaSFNtg4",
+      "url": "https://www.youtube.com/watch?v=02VzpIKabL8",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/5BPEaSFNtg4.txt"
+      "file_path": "pdfs/02VzpIKabL8.txt"
     }
   ],
   "electronics": [
@@ -33,11 +33,11 @@
   ],
   "coding": [
     {
-      "id": "kqtD5dpn9C8",
+      "id": "QXeEoD0pB3E",
       "title": "Tutorial Video (python programming tutorial beginners)",
-      "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+      "url": "https://www.youtube.com/watch?v=QXeEoD0pB3E",
       "amharic_text": "ይህ በcoding ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/kqtD5dpn9C8.txt"
+      "file_path": "pdfs/QXeEoD0pB3E.txt"
     },
     {
       "id": "iWS9ogMPOI0",
@@ -56,11 +56,11 @@
       "file_path": "pdfs/c4VrA0kx5zc.txt"
     },
     {
-      "id": "TFkUan5Uujs",
+      "id": "NRj6gzah7JA",
       "title": "Tutorial Video (robotics basics tutorial)",
-      "url": "https://www.youtube.com/watch?v=TFkUan5Uujs",
+      "url": "https://www.youtube.com/watch?v=NRj6gzah7JA",
       "amharic_text": "ይህ በautomation ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/TFkUan5Uujs.txt"
+      "file_path": "pdfs/NRj6gzah7JA.txt"
     }
   ]
 }
