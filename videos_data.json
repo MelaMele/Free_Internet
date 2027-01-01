@@ -1,18 +1,18 @@
 {
   "automotive": [
     {
-      "id": "zYMzE4xnjtc",
+      "id": "ZQvfHyfgBtA",
       "title": "Tutorial Video (car engine working tutorial)",
-      "url": "https://www.youtube.com/watch?v=zYMzE4xnjtc",
+      "url": "https://www.youtube.com/watch?v=ZQvfHyfgBtA",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/zYMzE4xnjtc.txt"
+      "file_path": "pdfs/ZQvfHyfgBtA.txt"
     },
     {
-      "id": "02VzpIKabL8",
+      "id": "lpenIb9Yfn4",
       "title": "Tutorial Video (car diagnostic code OBD2 basics)",
-      "url": "https://www.youtube.com/watch?v=02VzpIKabL8",
+      "url": "https://www.youtube.com/watch?v=lpenIb9Yfn4",
       "amharic_text": "ይህ በautomotive ዘርፍ የተዘጋጀ ሙያዊ ትምህርታዊ ቪዲዮ ነው።",
-      "file_path": "pdfs/02VzpIKabL8.txt"
+      "file_path": "pdfs/lpenIb9Yfn4.txt"
     }
   ],
   "electronics": [
